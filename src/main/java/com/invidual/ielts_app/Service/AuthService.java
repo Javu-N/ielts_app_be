@@ -37,7 +37,12 @@ public class AuthService {
         User user = new User();
         user.setEmail(request.getEmail());
         user.setPassword(passwordEncoder.encode(request.getPassword()));
+        user.setPhone(request.getPhone());
+        user.setSocialId(request.getSocialId());
+        user.setRole(request.getRole());
+        user.setCurrentLevel(request.getCurrentLevel());
         user.setName(request.getName());
+        user.setTargetScore(request.getTargetScore());
         user.setRole("student");
 
         userRepository.save(user);

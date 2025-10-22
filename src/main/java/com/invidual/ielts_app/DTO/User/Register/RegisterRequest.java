@@ -10,7 +10,10 @@ public class RegisterRequest {
     public String password;
     public String name;
     public String role;
-
+    public String phone;
+    private String socialId;
+    private Integer targetScore;
+    private String currentLevel;
     // getters, setters
 }
 
